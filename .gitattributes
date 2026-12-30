@@ -1,0 +1,4 @@
+# Hook scripts run on Linux: a CRLF shebang breaks them.
+*.sh text eol=lf
+*.yml text eol=lf
+*.html text
